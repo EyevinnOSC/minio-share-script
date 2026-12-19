@@ -22,7 +22,7 @@
 
 ## Installation Instructions
 
-You need to have a minIO insance running on Open Source Cloud. If you don't have it you can sign up for free and initiate your instance [here](www.osaas.io). No creditcard needed and you may try the service under the free account. 
+You need to have a minIO insance running on Open Source Cloud. If you don't have it you can sign up for free and initiate your instance [here](https://www.liivo.ai/). No creditcard needed and you may try the service under the free account. 
 
 For more instructions please see this [tutorial](https://docs.osaas.io/osaas.wiki/Service%3A-MinIO.html).
 
